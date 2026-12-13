@@ -12,18 +12,10 @@
 </a>
 
 <p>
-<a href="https://github.com/bkbilal009">
-<img src="https://img.shields.io/badge/GitHub-bkbilal009-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://www.linkedin.com/in/muhammad-bilal-dev/">
-<img src="https://img.shields.io/badge/LinkedIn-Muhammad_Bilal-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="https://leetcode.com/u/Bkbilal/">
-<img src="https://img.shields.io/badge/LeetCode-Bkbilal-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-<a href="mailto:bilal.dev009@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<a href="https://github.com/bkbilal009"><img src="https://img.shields.io/badge/GitHub-bkbilal009-181717?style=for-the-badge&logo=github" /></a>
+<a href="https://www.linkedin.com/in/muhammad-bilal-dev/"><img src="https://img.shields.io/badge/LinkedIn-Muhammad_Bilal-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+<a href="https://leetcode.com/u/Bkbilal/"><img src="https://img.shields.io/badge/LeetCode-Bkbilal-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+<a href="mailto:bilal.dev009@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=bkbilal009&label=PROFILE%20VIEWS&color=36BCF7&style=for-the-badge" />
@@ -36,17 +28,16 @@
 
 # 👨‍💻 About Me
 
-Hi, I'm **Muhammad Bilal**, an AI Engineer, Computer Science student, Competitive Programmer, Technical Trainer, and Mentor from Pakistan.
+Hi, I'm **Muhammad Bilal**, an AI-focused developer, Computer Science student, Competitive Programmer, Technical Trainer, and Mentor from Pakistan.
 
 I'm passionate about building intelligent applications, exploring emerging technologies, and solving challenging problems through programming.
 
-My journey revolves around three major areas:
+### My Focus Areas
 
 - 🤖 **Applied AI:** Retrieval-Augmented Generation (RAG), LLM applications, Agentic AI, and multi-agent workflows.
 - 🧠 **Competitive Programming:** Data Structures, Algorithms, C++, and international programming competitions.
+- 💻 **Software Engineering:** Building practical applications, APIs, and intelligent tools.
 - 🌍 **Community & Leadership:** Technical training, mentoring, hackathon judging, and helping beginners grow.
-
-I believe in continuously learning, building practical solutions, sharing knowledge, and creating meaningful impact through technology.
 
 > "Build things. Solve problems. Teach others."
 
@@ -58,91 +49,75 @@ I believe in continuously learning, building practical solutions, sharing knowle
 
 ## 🎄 Advent of Code 2026
 
-<img src="https://img.shields.io/badge/Advent_of_Code-24_Stars-5b4636?style=for-the-badge&logo=adventofcode" />
+<img src="https://img.shields.io/badge/ADVENT_OF_CODE-2026-5b4636?style=for-the-badge&logo=adventofcode" />
 
-### 12/12 Days Completed | 24/24 Stars
+### ⭐ 12/12 Days Completed | 24/24 Stars
 
 Successfully completed all twelve days of Advent of Code 2026.
 
-**Reported Competition Rankings:**
+<img src="https://img.shields.io/badge/🇵🇰_Pakistan-Rank_%231-008000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/🌍_International-Rank_%232-FFD700?style=for-the-badge" />
 
-<img src="https://img.shields.io/badge/Pakistan-Rank_%231-008000?style=for-the-badge" />
-<img src="https://img.shields.io/badge/International-Rank_%232-FFD700?style=for-the-badge" />
-
-[View Achievement & Competition Journey](https://lnkd.in/p/d7DYY2sA)
+[View Achievement](https://lnkd.in/p/d7DYY2sA)
 
 ---
 
 ## 🧱 CALICO 2026 | UC Berkeley
 
-<img src="https://img.shields.io/badge/Silver-Brick_Award-C0C0C0?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Bronze-Brick_Award-CD7F32?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SILVER-Brick_Award-C0C0C0?style=for-the-badge" />
+<img src="https://img.shields.io/badge/BRONZE-Brick_Award-CD7F32?style=for-the-badge" />
 
-- Silver Brick Award
-- Bronze Brick Award
+- 🥈 Silver Brick Award
+- 🥉 Bronze Brick Award
 - Multiple CALICO competition participations
 - Three-time MIT programming competition participant
 
-[View Awards & Achievements](https://lnkd.in/p/dPenYNNH)
+[View Awards](https://lnkd.in/p/dPenYNNH)
 
 ---
 
 ## 🧩 Harvard CS50x Puzzle Day
 
-<img src="https://img.shields.io/badge/Harvard_CS50x-10%2F10_Perfect_Score-A51C30?style=for-the-badge" />
+<img src="https://img.shields.io/badge/HARVARD_CS50x-10%2F10_PERFECT_SCORE-A51C30?style=for-the-badge" />
 
 - Solved all 10 puzzles.
 - Successfully completed the final metapuzzle.
 - Achieved a perfect score of 10/10.
 
-[View Puzzle Day Achievement](https://lnkd.in/p/dSUC4Ujk)
-
----
-
-## 🚀 NASA Space Apps Challenge 2026
-
-<img src="https://img.shields.io/badge/NASA_Space_Apps-Global_Nominee-0B3D91?style=for-the-badge&logo=nasa" />
-
-**Team:** Quantum_Novas
-
-Worked on a SPHEREx-focused project exploring astronomy imagery and space data.
-
-[Explore Project Repository](https://github.com/bkbilal009/planet-x-spherex-nasa-2026)
+[View Achievement](https://lnkd.in/p/dSUC4Ujk)
 
 ---
 
 ## 🥇 International Hackathon Recognition
 
-<img src="https://img.shields.io/badge/Special_Recognition-Award-FFD700?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Award_Value-%24100-008000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SPECIAL_RECOGNITION-AWARD-FFD700?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AWARD_VALUE-%24100-008000?style=for-the-badge" />
 
-Received a Special Recognition Award worth $100 with my hackathon team.
+Received a **Special Recognition Award worth $100** with my hackathon team.
 
 **Project:** TissueTech
 
-[Explore TissueTech Repository](https://github.com/bkbilal009/TissueTech-project-q2-hackathon)
+[Explore Project](https://github.com/bkbilal009/TissueTech-project-q2-hackathon)
 
 ---
 
 ## 🎓 Harvard Aspire Leaders Program 2026
 
-<img src="https://img.shields.io/badge/Harvard_ALP-2026-A51C30?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Score-99%2F100-008000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/HARVARD_ALP-2026-A51C30?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SCORE-99%2F100-008000?style=for-the-badge" />
 
-Completed the Harvard Aspire Leaders Program 2026 cohort.
+Harvard Aspire Leaders Program 2026 cohort.
 
-The program contributed to my professional development, leadership, communication, and personal growth.
-
----
+Focused on leadership, communication, professional development, and personal growth.
 
 </div>
 
-### Additional Competition & Program Achievements
+### 🌟 Additional Achievements
 
 - 🏆 Hacker Cup competition participation.
 - 🏅 UCLA programming competition participation.
 - 🧱 Multiple CALICO competition participations.
-- 🎯 Three-time MIT competition participant.
+- 🎯 Three-time MIT programming competition participant.
 - 🌍 International hackathon participation.
 - 🎓 Selected for McKinsey.org Forward Program.
 - ⚖️ Generative AI Hackathon Judge at Pak Angels.
@@ -165,7 +140,9 @@ Autonomous global cargo pathfinder routing agent.
 - Intelligent Routing
 - Python
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/bkbilal009/nexus-pathfinder)
+<a href="https://github.com/bkbilal009/nexus-pathfinder">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github" />
+</a>
 
 </td>
 
@@ -181,28 +158,15 @@ A low-cost multi-parameter monitoring framework exploring pressure-ulcer prevent
 - IoT Sensors
 - Machine Learning
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/bkbilal009/TissueTech-project-q2-hackathon)
+<a href="https://github.com/bkbilal009/TissueTech-project-q2-hackathon">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github" />
+</a>
 
 </td>
 
 </tr>
 
 <tr>
-
-<td width="50%" valign="top">
-
-### 🌌 Planet-X | SPHEREx
-
-NASA Space Apps project involving astronomy imagery and SPHEREx data exploration.
-
-**Focus Areas:**
-- Space Data
-- Image Analysis
-- Data Exploration
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/bkbilal009/planet-x-spherex-nasa-2026)
-
-</td>
 
 <td width="50%" valign="top">
 
@@ -215,13 +179,11 @@ A growing collection of algorithmic solutions documenting my competitive program
 - Data Structures
 - Algorithms
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/bkbilal009/LeetCode)
+<a href="https://github.com/bkbilal009/LeetCode">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github" />
+</a>
 
 </td>
-
-</tr>
-
-<tr>
 
 <td width="50%" valign="top">
 
@@ -234,17 +196,25 @@ An agentic analytics project exploring AI-assisted workflows and data-driven ins
 - Supabase
 - Analytics
 
-[![GitHub](https://img.shields.io/badge/Explore_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/bkbilal009)
+<a href="https://github.com/bkbilal009">
+<img src="https://img.shields.io/badge/EXPLORE_GITHUB-181717?style=for-the-badge&logo=github" />
+</a>
 
 </td>
 
-<td width="50%" valign="top">
+</tr>
 
-### 🔗 More Projects
+<tr>
 
-Explore my software development experiments, hackathon prototypes, AI applications, and programming projects.
+<td colspan="2" align="center">
 
-[![All Repositories](https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/bkbilal009?tab=repositories)
+### 🔗 Explore More Projects
+
+Discover my software development experiments, hackathon prototypes, AI applications, and programming projects.
+
+<a href="https://github.com/bkbilal009?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-2563EB?style=for-the-badge&logo=github" />
+</a>
 
 </td>
 
@@ -265,19 +235,23 @@ Explore my software development experiments, hackathon prototypes, AI applicatio
 
 <br/>
 
-<a href="https://github.com/bkbilal009/DSA-365-Days-Challenge">
-<img src="https://img.shields.io/badge/DSA-365_Days_Challenge-2563EB?style=for-the-badge&logo=github" />
+<a href="https://leetcode.com/u/Bkbilal/">
+<img src="https://img.shields.io/badge/LEETCODE-VIEW_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
+<a href="https://github.com/bkbilal009/LeetCode">
+<img src="https://img.shields.io/badge/PROBLEM_SOLUTIONS-181717?style=for-the-badge&logo=github" />
 </a>
 
 <a href="https://adventofcode.com/2026">
-<img src="https://img.shields.io/badge/Advent_of_Code-2026-5b4636?style=for-the-badge&logo=adventofcode" />
+<img src="https://img.shields.io/badge/ADVENT_OF_CODE-2026-5b4636?style=for-the-badge&logo=adventofcode" />
 </a>
 
 </div>
 
 I continuously practice Data Structures and Algorithms to improve my logical thinking, problem-solving abilities, and programming consistency.
 
-My competitive programming journey includes:
+### Competition Experience
 
 - LeetCode problem-solving.
 - Advent of Code challenges.
@@ -325,7 +299,7 @@ Evaluating projects and providing constructive technical feedback to teams.
 
 | Organization / Program | Involvement |
 |:---|:---|
-| Pak Angels | Generative AI Hackathon Judge & Community Contributor |
+| Pak Angels | Generative AI Hackathon Judge |
 | BioCode Innovators | Prompt Engineering Trainer |
 | iCodeGuru | Technical Learning & Mentorship |
 | Harvard Aspire Leaders Program | ALP 2026 Participant |
@@ -333,12 +307,12 @@ Evaluating projects and providing constructive technical feedback to teams.
 
 ### Training & Knowledge Sharing
 
-- Programming fundamentals and problem-solving.
+- Programming Fundamentals and Problem Solving.
 - Generative AI and Prompt Engineering.
-- Prompt evaluation and optimization.
-- Red Teaming and AI security.
-- Practical AI applications.
-- Mentorship and technical guidance.
+- Prompt Evaluation and Optimization.
+- Red Teaming and AI Security.
+- Practical AI Applications.
+- Mentorship and Technical Guidance.
 
 I strongly believe that sharing knowledge is one of the best ways to grow as an engineer and contribute to the developer community.
 
@@ -356,7 +330,7 @@ I strongly believe that sharing knowledge is one of the best ways to grow as an 
 <tr>
 <td width="22%" align="center">
 
-**Languages**
+**💻 Languages**
 
 </td>
 <td width="78%">
@@ -443,7 +417,7 @@ I strongly believe that sharing knowledge is one of the best ways to grow as an 
 
 <div align="center">
 
-### GitHub Overview
+### 📈 GitHub Overview
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=bkbilal009&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
 
@@ -451,19 +425,19 @@ I strongly believe that sharing knowledge is one of the best ways to grow as an 
 
 <br/>
 
-### Contribution Streak
+### 🔥 Contribution Streak
 
 <img src="https://streak-stats.demolab.com?user=bkbilal009&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 
 <br/>
 
-### Contribution Activity
+### 📅 Contribution Activity
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=bkbilal009&theme=tokyo-night&hide_border=true&area=true" width="98%" alt="GitHub Activity Graph" />
 
 <br/>
 
-### GitHub Trophies
+### 🏅 GitHub Trophies
 
 <img src="https://github-profile-trophy.vercel.app/?username=bkbilal009&theme=tokyonight&no-frame=true&no-bg=true&column=7" width="98%" alt="GitHub Profile Trophies" />
 
@@ -471,7 +445,7 @@ I strongly believe that sharing knowledge is one of the best ways to grow as an 
 
 ---
 
-# 🌐 Connect With Me
+# 🌐 Let's Connect
 
 <div align="center">
 
@@ -505,7 +479,7 @@ I strongly believe that sharing knowledge is one of the best ways to grow as an 
 
 <div align="center">
 
-### ⭐ Learning Consistently. Building Fearlessly. Competing Globally.
+### 🚀 Learning Consistently. Building Fearlessly. Competing Globally.
 
 **Creating technology that makes a difference.**
 
