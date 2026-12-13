@@ -1,159 +1,208 @@
-<!-- ============================================================
-  GitHub Profile README — Muhammad Bilal (@bkbilal009)
-  Verifiable data only. Pending items marked in comments.
-  ============================================================ -->
+<!-- GitHub Profile README | Muhammad Bilal | bkbilal009 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Muhammad%20Bilal&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,45:164e63,100:2563eb&height=230&section=header&text=Muhammad%20Bilal&fontSize=48&fontColor=ffffff&fontAlignY=36&animation=fadeIn" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?lines=AI+Engineer;Agentic+AI+Developer;Competitive+Programmer;Technical+Trainer+%26+Mentor;Building+Intelligent+Systems&font=Fira+Code&center=true&width=600&height=50&duration=4000&pause=1000&color=36BCF7&vCenter=true&size=22" alt="Typing SVG" />
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&height=55&lines=AI+Engineer+%7C+Agentic+AI+Developer;Competitive+Programmer;International+Hackathon+Participant;Technical+Trainer+%26+Mentor;Building+Intelligent+Systems" alt="Typing Introduction"/>
 </a>
 
 <p>
-  <a href="https://github.com/bkbilal009"><img src="https://img.shields.io/badge/GitHub-bkbilal009-181717?style=for-the-badge&logo=github" /></a>
-  <a href="https://www.linkedin.com/in/muhammad-bilal-dev/"><img src="https://img.shields.io/badge/LinkedIn-Muhammad_Bilal-0A66C2?style=for-the-badge&logo=linkedin" /></a>
-  <a href="https://leetcode.com/u/Bkbilal/"><img src="https://img.shields.io/badge/LeetCode-Bkbilal-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-  <a href="mailto:bilal.dev009@gmail.com"><img src="https://img.shields.io/badge/Email-bilal.dev009-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/bkbilal009"><img src="https://img.shields.io/badge/GitHub-bkbilal009-181717?style=for-the-badge&logo=github"/></a>
+<a href="https://www.linkedin.com/in/muhammad-bilal-dev/"><img src="https://img.shields.io/badge/LinkedIn-Muhammad_Bilal-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+<a href="https://leetcode.com/u/Bkbilal/"><img src="https://img.shields.io/badge/LeetCode-Bkbilal-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+<a href="mailto:bilal.dev009@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=bkbilal009&label=Profile%20Views&color=36BCF7&style=flat-square" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=bkbilal009&label=PROFILE%20VIEWS&color=0e7490&style=for-the-badge"/>
+
+### Building Intelligent Systems. Solving Real Problems. Creating Impact.
 
 </div>
 
 ---
 
-## About Me
+## 👋 About Me
 
-**AI Engineer | Computer Science Student | Competitive Programmer | Agentic AI Developer | Technical Trainer | Mentor**
+I'm **Muhammad Bilal**, an AI-focused developer, computer science student, competitive programmer, technical trainer, and mentor from Pakistan.
 
-I build intelligent systems and solve algorithmic problems. My focus areas include:
+I enjoy turning ideas into practical software and exploring how AI can solve real-world problems.
 
-- **Applied AI** — RAG pipelines, LLM-powered applications, agentic workflows
-- **Competitive Programming** — Data Structures, Algorithms, contest problem-solving
-- **Technical Training & Mentorship** — Helping beginners and developers grow
+### My Focus Areas
 
-I believe in building things that work, teaching what I learn, and solving problems systematically.
+- 🤖 **Applied AI:** RAG applications, LLM-powered products, Agentic AI, and multi-agent systems.
+- 🧠 **Competitive Programming:** Data Structures, Algorithms, C++, and international competitions.
+- 💻 **Software Engineering:** Building practical applications, APIs, and intelligent tools.
+- 🎓 **Leadership & Mentorship:** Teaching programming, mentoring learners, and judging hackathons.
+
+> Learn continuously. Build with purpose. Compete globally. Help others grow.
 
 ---
 
-## Achievement Highlights
+## 🏆 Achievements & International Recognition
 
-> **Note:** Only achievements with verifiable evidence or conservative framing are listed here. Additional achievements pending proof verification.
+<div align="center">
+
+### 🎄 Advent of Code 2026
+
+<img src="https://img.shields.io/badge/Advent_of_Code-24_Stars-5b4636?style=for-the-badge&logo=adventofcode"/>
+
+**12/12 Days Completed | 24/24 Stars**
+
+Successfully completed all twelve days of Advent of Code 2026.
+
+Reported competition rankings:
+- 🇵🇰 Pakistan Rank #1
+- 🌍 International Rank #2
+
+[View Achievement](https://lnkd.in/p/d7DYY2sA)
+
+---
+
+### 🧱 CALICO 2026 | UC Berkeley
+
+<img src="https://img.shields.io/badge/CALICO-Silver_Brick_Award-9CA3AF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CALICO-Bronze_Brick_Award-CD7F32?style=for-the-badge"/>
+
+- Silver Brick Award
+- Bronze Brick Award
+- Multiple competition participations
+- Three-time MIT competition participant
+
+[View Awards](https://lnkd.in/p/dPenYNNH)
+
+---
+
+### 🧩 Harvard CS50x Puzzle Day
+
+<img src="https://img.shields.io/badge/Harvard_CS50x-10%2F10_Perfect_Score-A51C30?style=for-the-badge"/>
+
+- Solved all 10 puzzles.
+- Completed the final metapuzzle.
+- Achieved a perfect score.
+
+[View Achievement](https://lnkd.in/p/dSUC4Ujk)
+
+---
+
+### 🚀 NASA Space Apps Challenge 2026
+
+**Global Nominee | Team Quantum_Novas**
+
+Worked on a SPHEREx-focused project involving astronomy imagery and space data.
+
+[Explore Project Repository](https://github.com/bkbilal009/planet-x-spherex-nasa-2026)
+
+---
+
+### 🥇 International Hackathon Recognition
+
+**Special Recognition Award | $100**
+
+Collaborated with an international team and received a Special Recognition Award for our hackathon project.
+
+[Explore TissueTech Project](https://github.com/bkbilal009/TissueTech-project-q2-hackathon)
+
+---
+
+### 🎓 Harvard Aspire Leaders Program 2026
+
+**ALP Cohort 2026 | 99/100 (self-reported)**
+
+Completed the Harvard Aspire Leaders Program and continued developing leadership, communication, and professional skills.
+
+[LinkedIn Profile](https://www.linkedin.com/in/muhammad-bilal-dev/)
+
+</div>
+
+### Additional Achievements
+
+- Hacker Cup competition participation.
+- UCLA programming competition participation.
+- Multiple CALICO competitions.
+- Three-time MIT competition participant.
+- McKinsey.org Forward Program selection.
+- International hackathon participation.
+- Generative AI Hackathon Judge at Pak Angels.
+
+---
+
+## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🎄 Advent of Code 2026
-**Completed all 12 days — 24 stars**
+### 🧭 Nexus Pathfinder
 
-Solved every puzzle in the 2026 Advent of Code event. Full completion demonstrates consistent daily problem-solving across algorithmic challenges.
+Autonomous global cargo pathfinder routing agent.
 
-</td>
-<td width="50%">
+**Focus:** Agentic Workflows, Routing, Python.
 
-### 🏆 CALICO Participation
-**Multiple competition participations**
-
-Participated in CALICO (UC Berkeley's programming competition) across multiple seasons, competing against teams from universities worldwide.
+[View Repository](https://github.com/bkbilal009/nexus-pathfinder)
 
 </td>
-</tr>
-<tr>
-<td width="50%">
 
-### 🧩 Harvard CS50x Puzzle Day
-**Solved all puzzles including metapuzzle**
+<td width="50%" valign="top">
 
-Completed the annual CS50x Puzzle Day challenge, solving every puzzle and the final metapuzzle.
+### 🩺 TissueTech
 
-</td>
-<td width="50%">
+A low-cost multi-parameter monitoring framework exploring pressure-ulcer prevention using IoT and Machine Learning.
 
-### 🩺 TissueTech Hackathon Project
-**IoT + ML for pressure ulcer prevention**
-
-Built a low-cost multi-parameter monitoring framework. Referenced in academic paper as a public implementation.
+**Tech:** Python, ESP32, IoT, ML.
 
 [View Repository](https://github.com/bkbilal009/TissueTech-project-q2-hackathon)
 
 </td>
 </tr>
-</table>
 
-<!-- ============================================================
-     PENDING VERIFICATION — Uncomment and add proof before enabling
-     
-### 🥇 Advent of Code 2026 — Rankings
-- Pakistan Rank #1
-- International Rank #2
-- Proof: [link]
-
-### 🥈 CALICO Awards
-- Silver Brick Award
-- Bronze Brick Award
-- Proof: [link]
-
-### 🏅 Harvard CS50x Puzzle Day
-- Perfect Score: 10/10
-- Winner Status
-- Proof: [link]
-
-### 🎓 Harvard Aspire Leaders Program 2026
-- ALP Cohort 2026
-- Score: 99/100
-
-     ============================================================ -->
-
----
-
-## GitHub Analytics Dashboard
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=bkbilal009&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bkbilal009&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-
-<img src="https://streak-stats.demolab.com/?user=bkbilal009&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bkbilal009&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=bkbilal009&theme=tokyonight&no-frame=true&column=7&margin-w=8&margin-h=8" alt="GitHub Trophies" />
-
-</div>
-
----
-
-## Featured Projects
-
-> Selected based on technical depth and verifiability. More repositories available on my [GitHub profile](https://github.com/bkbilal009).
-
-<table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🩺 TissueTech — Pressure Ulcer Monitoring
-**Hackathon Project | IoT + Machine Learning**
+### 🌌 Planet-X / SPHEREx
 
-A low-cost multi-parameter monitoring framework for pressure ulcer prevention in resource-limited healthcare. The ML model fits within ESP32 flash storage for real-time inference without cloud dependency.
+NASA Space Apps project exploring astronomy imagery and SPHEREx data.
 
-**Tech:** Python, ESP32, IoT Sensors, ML, Dashboard
+**Focus:** Space Data, Image Analysis.
 
-[![Repo](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github)](https://github.com/bkbilal009/TissueTech-project-q2-hackathon)
+[View Repository](https://github.com/bkbilal009/planet-x-spherex-nasa-2026)
 
 </td>
-<td width="50%">
+
+<td width="50%" valign="top">
 
 ### 📊 LeetCode Solutions
-**Competitive Programming | Python**
 
-Active collection of LeetCode problem solutions with timestamped submissions. Includes problems across Easy, Medium, and Hard difficulty with documented approaches.
+A growing collection of algorithm and data-structure solutions documenting my problem-solving journey.
 
-**Tech:** Python, Algorithms, Data Structures
+**Tech:** Python, DSA, Algorithms.
 
-[![Repo](https://img.shields.io/badge/View_Repository-181717?style=flat-square&logo=github)](https://github.com/bkbilal009/LeetCode)
+[View Repository](https://github.com/bkbilal009/LeetCode)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 📈 VC Agentic Analytics
+
+An agentic analytics project exploring AI-assisted workflows and data-driven insights.
+
+**Focus:** Agentic AI, Supabase, Analytics.
+
+[Explore GitHub](https://github.com/bkbilal009)
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🔗 More Projects
+
+Explore my experiments, hackathon prototypes, and software development projects.
+
+[All Repositories](https://github.com/bkbilal009?tab=repositories)
 
 </td>
 </tr>
@@ -161,87 +210,143 @@ Active collection of LeetCode problem solutions with timestamped submissions. In
 
 ---
 
-## Competitive Programming
+## 🧠 Competitive Programming
 
 <div align="center">
 
-### LeetCode Profile
 <a href="https://leetcode.com/u/Bkbilal/">
-  <img src="https://leetcard.jacoblin.cool/Bkbilal?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
+<img src="https://leetcard.jacoblin.cool/Bkbilal?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Statistics"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/bkbilal009/DSA-365-Days-Challenge">
+<img src="https://img.shields.io/badge/DSA-365_Days_Challenge-2563eb?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://adventofcode.com/2026">
+<img src="https://img.shields.io/badge/Advent_of_Code-2026-5b4636?style=for-the-badge&logo=adventofcode"/>
 </a>
 
 </div>
 
-### Advent of Code 2026
-- **24 stars earned** across all 12 days
-- Full completion of the 2026 event
-- Daily problem-solving under time constraints
-
-### Other Competitions
-- **CALICO** — Multiple participations (UC Berkeley programming competition)
-- **Harvard CS50x Puzzle Day** — Solved all puzzles including metapuzzle
+I continuously practice algorithmic problem-solving to strengthen my logical thinking, consistency, and programming skills.
 
 ---
 
-## Technology Stack
-
-<div align="center">
-
-### Programming Languages
-<img src="https://skillicons.dev/icons?i=python,cpp,javascript,java&perline=4" alt="Languages" />
-
-### AI & Machine Learning
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,fastapi&perline=3" alt="AI/ML" />
-
-### Web Development
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express,tailwind&perline=7" alt="Web" />
-
-### Tools & Databases
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,mongodb,firebase,mysql&perline=7" alt="Tools" />
-
-</div>
-
----
-
-## Leadership & Mentorship
+## 🧑‍🏫 Leadership & Community
 
 <table>
 <tr>
 <td width="33%" align="center">
 
-### 🎓 Technical Trainer
-Delivered technical training sessions for beginners and developers, focusing on programming fundamentals and practical skills.
+### 🎤 Technical Trainer
+
+Delivering beginner-friendly programming and Generative AI training sessions.
 
 </td>
 <td width="33%" align="center">
 
-### 🧑‍🏫 Mentor
-Guided learners through programming challenges, project development, and career preparation in tech.
+### 🤝 Mentor
+
+Helping learners improve their programming, problem-solving, and technical skills.
 
 </td>
 <td width="33%" align="center">
 
 ### ⚖️ Hackathon Judge
-Evaluated hackathon projects and provided technical feedback to participating teams.
+
+Evaluating projects and providing constructive technical feedback.
 
 </td>
 </tr>
 </table>
 
-**Community Involvement:** Pak Angels · BioCode Innovators · iCodeGuru
+### Community Involvement
+
+- Pak Angels
+- BioCode Innovators
+- iCodeGuru
+- Harvard Aspire Leaders Program
+- McKinsey.org Forward
+
+I believe technology becomes more meaningful when knowledge is shared.
 
 ---
 
-## Connect With Me
+## 🧰 Technology Stack
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-bkbilal009-181717?style=for-the-badge&logo=github)](https://github.com/bkbilal009)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad_Bilal-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/muhammad-bilal-dev/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Bkbilal-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Bkbilal/)
-[![Instagram](https://img.shields.io/badge/Instagram-bk__bilal-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/bk__bilal/)
-[![Email](https://img.shields.io/badge/Email-bilal.dev009-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bilal.dev009@gmail.com)
-[![Discord](https://img.shields.io/badge/Discord-muhammadbilal.09-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/muhammadbilal.09)
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,cpp,js,java&perline=4"/>
+
+### AI & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,fastapi&perline=3"/>
+
+### Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express,tailwind&perline=7"/>
+
+### Tools & Databases
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,mongodb,firebase,mysql,supabase&perline=8"/>
+
+</div>
+
+---
+
+## 📊 GitHub Analytics Dashboard
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=bkbilal009&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bkbilal009&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=bkbilal009&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bkbilal009&theme=tokyo-night&hide_border=true&area=true" width="98%"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=bkbilal009&theme=tokyonight&no-frame=true&no-bg=true&column=7" width="98%"/>
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/bkbilal009">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/muhammad-bilal-dev/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://www.instagram.com/bk__bilal/">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram"/>
+</a>
+
+<a href="https://leetcode.com/u/Bkbilal/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="mailto:bilal.dev009@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+**Discord:** `muhammadbilal.09`
 
 </div>
 
@@ -249,10 +354,14 @@ Evaluated hackathon projects and provided technical feedback to participating te
 
 <div align="center">
 
-### ⭐ From [bkbilal009](https://github.com/bkbilal009)
+### Learning Consistently. Building Fearlessly. Competing Globally.
 
-*"Build things. Solve problems. Teach others."*
+**Creating technology that makes a difference.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%" />
+<br/>
+
+⭐ Thanks for visiting my profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,45:164e63,100:2563eb&height=120&section=footer" width="100%"/>
 
 </div>
